@@ -38,7 +38,8 @@ In order to create a pouchDB database in the browser, we can simple use the foll
 
 4. Update a document
 
-   ```public put(id: string, document: any) {
+   ```
+     public put(id: string, document: any) {
       document._id = id;
       return this.get(id).then(result => {
           document._rev = result._rev;
@@ -53,6 +54,7 @@ In order to create a pouchDB database in the browser, we can simple use the foll
           }
       });
      }
+
 
 
 5. Delete a document

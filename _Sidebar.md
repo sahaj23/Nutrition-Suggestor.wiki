@@ -1,4 +1,4 @@
-# My menu
+# Walkthrough
 * [Home][home]
 * [PouchDB][pouchdb]
 * [Couchbase Server][cbserver]

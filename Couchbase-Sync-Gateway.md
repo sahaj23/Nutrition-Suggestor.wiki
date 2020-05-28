@@ -81,7 +81,7 @@ In our example, a user Smith can be assigned a role of lose-weight, and he will 
 
 See how the whole use-case has been simplified using these features of sync-gateway.
 
-### Admin API
+### Admin Rest API
 
 The following endpoints help us do the admin functionality of sync gateway like handeling users, roles, etc.
 There are a lot of admin functionalities, but we will discuss only two that concern us right now.
@@ -117,3 +117,36 @@ In postman, send a post request to localhost:4985/database-name/_user and in the
   "disabled": false
 }
 ```
+
+### Public Rest API
+
+
+**Create a user session**
+
+We can use this API for user authentication. If the credentials provided in the request body are valid, the session is created with an idle session timeout of 24 hours, and Set-Cookie response header contains the session credentials. This stores the session id in browser, and is sent attached to subsequent requests, thus server only sends the data that is applicable to the user.
+
+Send a post request to localhost:4984/database-name/_session with following body
+
+```
+{
+  "name": "string",
+  "password": "string"
+}
+```
+
+The response body from server is
+
+```
+{
+  "authentication_handlers": [
+    "string"
+  ],
+  "ok": true,
+  "userCtx": {
+    "channels": {},
+    "name": "string"
+  }
+}
+```
+
+Refer https://docs.couchbase.com/sync-gateway/current/rest-api.html#/session/post__db___session for more api end-points.

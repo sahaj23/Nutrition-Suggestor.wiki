@@ -44,3 +44,17 @@ In the above code we are defining our remote Sync Gateway host and database name
 Since change events only trigger as they happen, we need to fetch all the documents when we first initialize the application.
 
 This much knowledge will help you make your own angular application, which supports online as well as offline usage.
+
+### Sample Application
+
+In this application, users will be registered by admin with certain roles like weight-loss, muscle-gain, etc. and these roles will have food categories as channels, like vegetables,fruits, meat, etc. 
+
+The login page for user looks like:
+
+![Login](https://user-images.githubusercontent.com/20662733/83321667-dad95580-a26e-11ea-96c8-34a8a5881a0c.png)
+
+Once the user enters his credentials, and clicks login, a request will be sent to localhost:4984/database-name/_session with the credentials. Server will send a cookie if the credentials were correct, and browser will store the cookie and send to server with the subsequent requests till the user is logged in. Once the user logs out, we destroy the cookie and the indexed DB.
+
+After a successful login, user will only be shown the documents which lie under his role, as shown below:
+
+![Dashboard](https://user-images.githubusercontent.com/20662733/83321671-e62c8100-a26e-11ea-8f63-9edfc3b9ec58.png)

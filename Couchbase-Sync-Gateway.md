@@ -56,6 +56,11 @@ _**~/Downloads/couchbase-sync-gateway/bin/sync_gateway ~/path/to/config.json**_
 
 Now the sync gateway is up and is connected to couchbase server and pouch db and syncing has started working.
 
+Once the server is up, you can see the documents as shown below:
+
+![Sync-gateway](https://user-images.githubusercontent.com/20662733/83321290-32c28d00-a26c-11ea-858c-578cc914d9a7.png)
+
+
 ### Terminologies
 
 In order to explain the following, lets consider a use-case.
@@ -68,11 +73,21 @@ Sync Gateway uses channels to make it easy to share a database between a large n
 
 In our example, the food categories can be channels. We can make channels based on the category of food item, and items belonging to a specific food category will be added to a particular channel. We can accomplish that using the sync function in config file.
 
+You can check the channels as shown below:
+
+![Channels](https://user-images.githubusercontent.com/20662733/83321319-73220b00-a26c-11ea-87be-cc3ca2e2dd57.png)
+
+
+
 **2. Roles**
 
 Roles are named collections of channels. Many channels can be assigned to a particular role.
 
 In our example, the goal of a user can be made role, that is, we can create roles like lose-weight, gain-weight, gain-muscle etc. And to each role, we can assign channels, like fruits,etc., which are essentially food categories. So a role can only see the channels that it possesses.
+
+Once a role is created, you can access it as follows:
+
+![Roles](https://user-images.githubusercontent.com/20662733/83321370-d01dc100-a26c-11ea-8dc1-f641da4a5588.png)
 
 **3. Users**
 
@@ -80,6 +95,10 @@ Users, as the name suggest, use the application. A user can be assigned one or m
 In our example, a user Smith can be assigned a role of lose-weight, and he will only be able to see the food-items (channels) that will help him lose weight.
 
 See how the whole use-case has been simplified using these features of sync-gateway.
+
+You can see the users as follows:
+
+![Users](https://user-images.githubusercontent.com/20662733/83321369-ce53fd80-a26c-11ea-8972-465deb5aafdc.png)
 
 ### Admin Rest API
 

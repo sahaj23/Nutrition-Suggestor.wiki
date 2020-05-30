@@ -1,11 +1,11 @@
 # Walkthrough
-* [Home][home]
+* [Introduction][intro]
 * [PouchDB][pouchdb]
 * [Couchbase Server][cbserver]
 * [Couchbase Sync Gateway][syncgateway]
 * [Angular][angular]
 
-[home]: https://github.com/sahaj23/Nutrition-Suggestor/wiki
+[intro]: https://github.com/sahaj23/Nutrition-Suggestor/wiki/Introduction
 [pouchdb]: https://github.com/sahaj23/Nutrition-Suggestor/wiki/PouchDB
 [cbserver]: https://github.com/sahaj23/Nutrition-Suggestor/wiki/Couchbase-server
 [syncgateway]: https://github.com/sahaj23/Nutrition-Suggestor/wiki/Couchbase-Sync-Gateway

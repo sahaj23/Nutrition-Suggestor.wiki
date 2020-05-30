@@ -14,6 +14,14 @@ In order to create a pouchDB database in the browser, we can simple use the foll
 
 `database = new PouchDB("food-items");`
 
+After the database is created, you can access it as shown below:
+
+
+
+![PouchDB](https://user-images.githubusercontent.com/20662733/83321021-76b49280-a26a-11ea-911c-d52b74fbd5a5.png)
+
+
+
 ### CRUD
 
 1. Create a document
